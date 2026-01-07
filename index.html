@@ -1,0 +1,221 @@
+<!-- =========================
+     index.html (FULL UPDATED)
+     Dashboard with Stats panel to the RIGHT of Active Forms
+     ========================= -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wolsey Tech Forms – Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Background Particles -->
+  <div class="particles">
+    <div class="particle" style="left: 8%; animation-delay: 0s;"></div>
+    <div class="particle" style="left: 16%; animation-delay: 2s;"></div>
+    <div class="particle" style="left: 24%; animation-delay: 4s;"></div>
+    <div class="particle" style="left: 35%; animation-delay: 1s;"></div>
+    <div class="particle" style="left: 48%; animation-delay: 3s;"></div>
+    <div class="particle" style="left: 60%; animation-delay: 5s;"></div>
+    <div class="particle" style="left: 72%; animation-delay: 2s;"></div>
+    <div class="particle" style="left: 84%; animation-delay: 4s;"></div>
+    <div class="particle" style="left: 92%; animation-delay: 1s;"></div>
+  </div>
+
+  <div class="container">
+
+    <!-- Header -->
+    <div class="header">
+      <div class="logo-area">
+        <div class="logo">WT</div>
+        <div class="brand-text">
+          <h1>Wolsey Tech Forms</h1>
+          <p>Next-Gen Forms Management</p>
+        </div>
+      </div>
+
+      <div class="nav">
+        <a class="nav-btn active" href="index.html">Dashboard</a>
+        <a class="nav-btn" href="form-builder.html">Builder</a>
+        <a class="nav-btn" href="#">Field Sync</a>
+        <a class="nav-btn" href="#">Analytics</a>
+      </div>
+    </div>
+
+    <!-- Main Grid (SIDEBAR + MAIN CONTENT) -->
+    <div class="main-grid">
+
+      <!-- Sidebar -->
+      <div class="sidebar">
+        <h3>Quick Actions</h3>
+
+        <div class="menu-item active">
+          <span class="menu-icon">📥</span>
+          <span>Upload Form</span>
+        </div>
+
+        <div class="menu-item">
+          <span class="menu-icon">🔄</span>
+          <span>Sync to Field</span>
+        </div>
+
+        <div class="menu-item">
+          <span class="menu-icon">📤</span>
+          <span>Upload from Field</span>
+        </div>
+
+        <div class="menu-item">
+          <span class="menu-icon">📁</span>
+          <span>Templates</span>
+        </div>
+
+        <div class="menu-item">
+          <span class="menu-icon">⚡</span>
+          <span>Offline Queue</span>
+        </div>
+
+        <div class="menu-item">
+          <span class="menu-icon">⚙️</span>
+          <span>Settings</span>
+        </div>
+      </div>
+
+      <!-- Main Content Column -->
+      <div class="content">
+
+        <!-- Upload Card (Full Width) -->
+        <div class="upload-card">
+          <div class="upload-icon">🚀</div>
+          <h3>Drop Your PDF Forms Here</h3>
+          <p style="color:#6b7280; font-weight:600;">or click to browse • Max 25MB</p>
+        </div>
+
+        <!-- NEW: Active Forms + System Stats side-by-side -->
+        <div class="forms-and-stats">
+
+          <!-- Active Forms -->
+          <div class="forms-section">
+            <div class="section-title">
+              <h2>Active Forms</h2>
+              <button class="btn-primary">+ Create New</button>
+            </div>
+
+            <div class="forms-grid">
+
+              <a href="form-builder.html" class="form-link">
+                <div class="form-card">
+                  <div class="form-preview">📋</div>
+                  <div class="form-title">Daily Field Ticket</div>
+                  <div class="form-meta">⏱️ Modified 2h ago</div>
+                  <div class="form-meta">📍 12 fields mapped</div>
+                  <span class="badge badge-success">Ready</span>
+                </div>
+              </a>
+
+              <a href="form-builder.html" class="form-link">
+                <div class="form-card">
+                  <div class="form-preview">🧾</div>
+                  <div class="form-title">Safety Checklist</div>
+                  <div class="form-meta">⏱️ Modified 1d ago</div>
+                  <div class="form-meta">📍 9 fields mapped</div>
+                  <span class="badge badge-warning">Needs Review</span>
+                </div>
+              </a>
+
+              <a href="form-builder.html" class="form-link">
+                <div class="form-card">
+                  <div class="form-preview">🏗️</div>
+                  <div class="form-title">Job Start Report</div>
+                  <div class="form-meta">⏱️ Modified 6h ago</div>
+                  <div class="form-meta">📍 15 fields mapped</div>
+                  <span class="badge badge-success">Ready</span>
+                </div>
+              </a>
+
+              <a href="form-builder.html" class="form-link">
+                <div class="form-card">
+                  <div class="form-preview">🛠️</div>
+                  <div class="form-title">Equipment Inspection</div>
+                  <div class="form-meta">⏱️ Modified 3d ago</div>
+                  <div class="form-meta">📍 7 fields mapped</div>
+                  <span class="badge badge-warning">Needs Review</span>
+                </div>
+              </a>
+
+              <a href="form-builder.html" class="form-link">
+                <div class="form-card">
+                  <div class="form-preview">📦</div>
+                  <div class="form-title">Materials Used</div>
+                  <div class="form-meta">⏱️ Modified 5h ago</div>
+                  <div class="form-meta">📍 10 fields mapped</div>
+                  <span class="badge badge-success">Ready</span>
+                </div>
+              </a>
+
+              <a href="form-builder.html" class="form-link">
+                <div class="form-card">
+                  <div class="form-preview">🧑‍🔧</div>
+                  <div class="form-title">Crew Timesheet</div>
+                  <div class="form-meta">⏱️ Modified 12h ago</div>
+                  <div class="form-meta">📍 11 fields mapped</div>
+                  <span class="badge badge-success">Ready</span>
+                </div>
+              </a>
+
+            </div>
+          </div>
+
+          <!-- System Stats (NOW ON THE RIGHT OF ACTIVE FORMS) -->
+          <div class="stats-panel">
+            <h3 class="panel-eyebrow">System Stats</h3>
+
+            <div class="stat-card">
+              <div class="stat-value">6</div>
+              <div class="stat-label">Active Forms</div>
+            </div>
+
+            <div class="stat-card">
+              <div class="stat-value">14</div>
+              <div class="stat-label">Offline Queue</div>
+            </div>
+
+            <div class="stat-card">
+              <div class="stat-value">3</div>
+              <div class="stat-label">Pending Review</div>
+            </div>
+
+            <div class="stat-card">
+              <div class="stat-value">98%</div>
+              <div class="stat-label">Sync Success</div>
+            </div>
+
+            <button class="sync-button">📦 Package for Offline Sync</button>
+
+            <div class="mini-info">
+              <div class="mini-title">Save Status</div>
+              <div class="mini-line">✅ Saved 1 minute ago</div>
+              <div class="mini-line">🗂️ Version: v1.3</div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+      <strong style="color:#111827;">Wolsey Tech Inc.</strong><br />
+      3903 57 Street, Camrose, AB<br />
+      📧 david.wolsey@wolsey-tech.com | 📞 (780) 608-1971<br />
+      <div style="margin-top: 15px; padding-top: 15px; border-top: 1px solid #e5e7eb;">
+        <em style="color: #9ca3af;">Student Prototype – Dashboard Wireframe</em>
+      </div>
+    </div>
+
+  </div>
+</body>
+</html>
